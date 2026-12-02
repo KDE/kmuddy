@@ -50,6 +50,8 @@ msgid ""
 "enter multiple commands here (separated by semi-colons, or another character "
 "defined in <b>global settings</b>)."
 msgstr ""
+"如果你点击按钮，将执行的命令。请注意，你可以在这里输入多个命令（用分号或在<b>"
+"全局设置</b>中定义的其他字符分隔）。"
 
 #: kmuddy/cbuttoneditor.cpp:83
 #, kde-format
@@ -66,7 +68,7 @@ msgstr "弹起命令(&U)"
 msgid ""
 "Command that will be executed if you click on the push-down button while "
 "it's pushed down."
-msgstr ""
+msgstr "如果您点击按下按钮，按下按键即可执行的命令。"
 
 #: kmuddy/cbuttoneditor.cpp:123 kmuddy/cshortcuteditor.cpp:114
 #: kmuddy/ctimereditor.cpp:132
@@ -84,7 +86,7 @@ msgstr "脚本(&S)"
 #: kmuddy/cbuttoneditor.cpp:125
 #, kde-format
 msgid "Script when &released"
-msgstr ""
+msgstr "脚本：发布时"
 
 #: kmuddy/cconnection.cpp:262
 #, kde-format
@@ -104,7 +106,7 @@ msgstr "断开"
 #: kmuddy/cconnection.cpp:423
 #, kde-format
 msgid "Close connection"
-msgstr ""
+msgstr "关闭连接"
 
 #: kmuddy/cconnection.cpp:423
 #, kde-format
