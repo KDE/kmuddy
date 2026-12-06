@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: kmuddy\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 02:54+0000\n"
-"PO-Revision-Date: 2026-11-26 18:14+0300\n"
+"PO-Revision-Date: 2026-12-05 21:56+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -717,7 +717,7 @@ msgstr "Tam eşleşme"
 #: kmuddy/ctriggereditor.cpp:179 libs/caliaseditor.cpp:102
 #, kde-format
 msgid "Sub-string"
-msgstr "Alt dizi"
+msgstr "Alt dizge"
 
 #: kmuddy/ctriggereditor.cpp:180 libs/caliaseditor.cpp:103
 #, kde-format
@@ -814,7 +814,7 @@ msgid ""
 "When enabled, this trigger will only match the text if there are spaces or "
 "nothing before/after the matched string."
 msgstr ""
-"Etkinleştirildiğinde, bu tetik, eşleşen diziden önce/sonra boşluklar vrasa "
+"Etkinleştirildiğinde, bu tetik, eşleşen dizgeden önce/sonra boşluklar varsa "
 "veya bir şey yoksa eşleşecektir."
 
 #: kmuddy/ctriggereditor.cpp:255 libs/caliaseditor.cpp:184
@@ -1173,7 +1173,7 @@ msgstr "Renkler"
 #: kmuddy/dialogs/dlgappsettings.cpp:99
 #, kde-format
 msgid "Strings"
-msgstr "Diziler"
+msgstr "Dizgeler"
 
 #: kmuddy/dialogs/dlgappsettings.cpp:102
 #, kde-format
@@ -1631,7 +1631,7 @@ msgstr "Açık renkler"
 #: kmuddy/dialogs/dlgappsettings.cpp:427
 #, kde-format
 msgid "&Command separator string"
-msgstr "&Komut ayırıcı dizisi"
+msgstr "&Komut ayırıcı dizgesi"
 
 #: kmuddy/dialogs/dlgappsettings.cpp:430
 #, kde-format
@@ -1640,12 +1640,12 @@ msgid ""
 "Here you can enter string that can be used to separate individual commands."
 msgstr ""
 "Birden çok komut girebilirsiniz, birlikte yürütülürler. Burada, bireysel "
-"komutları ayırmak için kullanılacak diziyi girebilirsiniz."
+"komutları ayırmak için kullanılacak dizgeyi girebilirsiniz."
 
 #: kmuddy/dialogs/dlgappsettings.cpp:434
 #, kde-format
 msgid "&Speed-walk string"
-msgstr "&Hızlı yürüme dizisi"
+msgstr "&Hızlı yürüme dizgesi"
 
 #: kmuddy/dialogs/dlgappsettings.cpp:437
 #, kde-format
@@ -1656,7 +1656,7 @@ msgid ""
 "direction can be set up in <i>MUD preferences</i> (<b>profile-based</b> "
 "connections only)."
 msgstr ""
-"Bu diziyle bir komut başlatırsanız komut hızlı yürüyüş olarak "
+"Bu dizgeyle bir komut başlatırsanız komut hızlı yürüyüş olarak "
 "yorumlanacaktır. Her karakter tek bir komut olarak ele alınır: n, s, w, e, "
 "j(=ne), k(=se), l(=sw), m(=nw), u, d.<p>Her yön için gönderilecek komutlar "
 "<i>MUD tercihlerinde</i> ayarlanabilir (yalnızca <b>profil tabanlı</b> "
@@ -1676,17 +1676,17 @@ msgid ""
 "(news, for example) will be treated as speed-walking. To avoid this, you'll "
 "have to type at least one character in upper-case."
 msgstr ""
-"Bunun etkinleştirilmesi, herhangi bir hızlı yürüyüş dizisi verilmemiş olsa "
-"bile KMuddy’nin hızlı yürüyüş dizilerini genişletmesine neden olacaktır. Bu, "
-"daha hızlı hızlı yürüyüşe izin verir; ancak yalnızca geçerli hızlı yürüyüş "
-"karakterlerinden (örneğin haberler) oluşan HER komutun hızlı yürüyüş olarak "
-"ele alınacağını unutmayın. Bunu önlemek için en az bir karakteri büyük "
-"harfle yazmanız gerekir."
+"Bunun etkinleştirilmesi, herhangi bir hızlı yürüyüş dizgesi verilmemiş olsa "
+"bile KMuddy’nin hızlı yürüyüş dizgelerini genişletmesine neden olacaktır. "
+"Bu, daha hızlı hızlı yürüyüşe izin verir; ancak yalnızca geçerli hızlı "
+"yürüyüş karakterlerinden (örneğin haberler) oluşan HER komutun hızlı yürüyüş "
+"olarak ele alınacağını unutmayın. Bunu önlemek için en az bir karakteri "
+"büyük harfle yazmanız gerekir."
 
 #: kmuddy/dialogs/dlgappsettings.cpp:451
 #, kde-format
 msgid "Macro-ca&ll string"
-msgstr "Makro &çağrısı dizisi"
+msgstr "Makro &çağrısı dizgesi"
 
 #: kmuddy/dialogs/dlgappsettings.cpp:454
 #, kde-format
@@ -1695,14 +1695,14 @@ msgid ""
 "a macro-call.<br>Syntax is &lt;this string&gt; &lt;command&gt; [parameters]  "
 "(/exec calls external scripts)"
 msgstr ""
-"Bir komutu bu diziyle başlatırsanız komut bir makro çağrısı olarak ele "
-"yorumlanır.<br>Sözdizim: &lt;bu dizi&gt; &lt;komut&gt; [parametreler]  (/"
+"Bir komutu bu dizgeyle başlatırsanız komut bir makro çağrısı olarak ele "
+"yorumlanır.<br>Söz dizimi: &lt;bu dizge&gt; &lt;komut&gt; [parametreler]  (/"
 "exec, dış betikleri çağırır)"
 
 #: kmuddy/dialogs/dlgappsettings.cpp:459
 #, kde-format
 msgid "&Repeater string"
-msgstr "&Yineleyici dizi"
+msgstr "&Yineleyici dizge"
 
 #: kmuddy/dialogs/dlgappsettings.cpp:462
 #, kde-format
@@ -1718,7 +1718,7 @@ msgstr ""
 #: kmuddy/dialogs/dlgappsettings.cpp:468
 #, kde-format
 msgid "&Focus string"
-msgstr "&Odak dizisi"
+msgstr "&Odak dizgesi"
 
 #: kmuddy/dialogs/dlgappsettings.cpp:471
 #, kde-format
@@ -1728,9 +1728,9 @@ msgid ""
 "connected characters.<br>Syntax is &lt;this string&gt; &lt;focus tab&gt; &lt;"
 "this string&gt; &lt;command&gt;"
 msgstr ""
-"Bu diziyle bir komut başlatılırsa komut bir komut-odak-çağrısı olarak "
+"Bu dizgeyle bir komut başlatılırsa komut bir komut-odak-çağrısı olarak "
 "yorumlanacaktır. Bu, diğer bağlı karakterlere komutlar göndermenizi sağlar."
-"<br>Sözdizim: &lt;bu dizi&gt; &lt;odak sekmesi&gt; &lt;bu dizi&gt; &lt;"
+"<br>Söz dizimi: &lt;bu dizge&gt; &lt;odak sekmesi&gt; &lt;bu dizge&gt; &lt;"
 "komut&gt;"
 
 #: kmuddy/dialogs/dlgappsettings.cpp:477
@@ -1744,8 +1744,8 @@ msgid ""
 "If a command is started with this string, it will be sent as-is, without any "
 "parsing. This string will be removed first."
 msgstr ""
-"Bir komut bu diziyle başlatılırsa hiçbir ayrıştırmaya maruz kalmadan olduğu "
-"gibi gönderilir. Dizi önceden kaldırılır."
+"Bir komut bu dizgeyle başlatılırsa hiçbir ayrıştırmaya maruz kalmadan olduğu "
+"gibi gönderilir. Dizge önden kaldırılır."
 
 #: kmuddy/dialogs/dlgappsettings.cpp:484
 #, kde-format
@@ -2289,7 +2289,7 @@ msgstr "Komutlar"
 #: kmuddy/dialogs/dlgprofilesettings.cpp:56
 #, kde-format
 msgid "Folders"
-msgstr "Dizinler"
+msgstr "Klasörler"
 
 #: kmuddy/dialogs/dlgprofilesettings.cpp:59
 #, kde-format
@@ -3094,7 +3094,7 @@ msgstr "Bu türden boşta özkaynak yok."
 #: kmuddy/macros.cpp:192
 #, kde-format
 msgid "/tick: syntax: /tick timer-name"
-msgstr "/tick: Sözdizim: /tick sayaç-adı"
+msgstr "/tick: Söz dizimi: /tick sayaç-adı"
 
 #: kmuddy/macros.cpp:200 kmuddy/macros.cpp:229
 #, kde-format
@@ -3121,7 +3121,7 @@ msgstr "Sayaç şimdi atacak."
 #: kmuddy/macros.cpp:221
 #, kde-format
 msgid "/ticknow: syntax: /ticknow timer-name"
-msgstr "/ticknow: Sözdizim: /ticknow sayaç-adı"
+msgstr "/ticknow: Söz dizimi: /ticknow sayaç-adı"
 
 #: kmuddy/macros.cpp:363
 #, kde-format
@@ -3221,7 +3221,7 @@ msgstr "/omove: Konum erim dışında"
 #: kmuddy/macros.cpp:540
 #, kde-format
 msgid "/oren: syntax: /oren object new-name"
-msgstr "/oren: Sözdizim: /oren nesne yeni adı"
+msgstr "/oren: Söz dizimi: /oren nesne yeni adı"
 
 #: kmuddy/macros.cpp:547
 #, kde-format
@@ -3246,7 +3246,7 @@ msgstr "/oren: Bu adda bir nesne hâlihazırda var."
 #: kmuddy/macros.cpp:581
 #, kde-format
 msgid "/opriority: syntax: /opriority object priority"
-msgstr "/opriority: Sözdizim: /opriority nesne öncelik"
+msgstr "/opriority: Söz dizimi: /opriority nesne öncelik"
 
 #: kmuddy/macros.cpp:588
 #, kde-format
@@ -3271,7 +3271,7 @@ msgstr "/odisable: Nesne yok."
 #: kmuddy/macros.cpp:641
 #, kde-format
 msgid "/osetbattr: syntax: /osetbattr object parameter value"
-msgstr "/osetbattr: Sözdizim: /osetbattr nesne parametre değer"
+msgstr "/osetbattr: Söz dizimi: /osetbattr nesne parametre değer"
 
 #: kmuddy/macros.cpp:648
 #, kde-format
@@ -3281,7 +3281,7 @@ msgstr "/osetbattr: Nesne yok."
 #: kmuddy/macros.cpp:665 kmuddy/macros.cpp:689
 #, kde-format
 msgid "/osetiattr: syntax: /osetbattr object parameter value"
-msgstr "/osetiattr: Sözdizim: /osetbattr nesne parametre değer"
+msgstr "/osetiattr: Söz dizimi: /osetbattr nesne parametre değer"
 
 #: kmuddy/macros.cpp:672
 #, kde-format
@@ -3576,7 +3576,7 @@ msgid ""
 "When enabled, this alias will only match the text if there are spaces or "
 "nothing before/after the matched string."
 msgstr ""
-"Etkinleştirildiğinde, bu arma yalnızca eşleşen diziden önce/sonra boşluklar "
+"Etkinleştirildiğinde, bu arma yalnızca eşleşen dizgeden önce/sonra boşluklar "
 "varsa veya bir şey yoksa metinle eşleşir."
 
 #: libs/caliaseditor.cpp:189
@@ -4717,7 +4717,7 @@ msgstr "Kısa Yönler Komutları"
 #: plugins/mapper/dialogs/dlgmapmovement.cpp:96
 #, kde-format
 msgid "Enter invalid movement string as a regular expression"
-msgstr "Bir düzenli ifade olarak geçersiz hareket dizisi gir"
+msgstr "Bir düzenli ifade olarak geçersiz hareket dizgesi gir"
 
 #. i18n: ectx: property (title), widget (QGroupBox, m_fraMovement)
 #: plugins/mapper/dialogs/dlgmapmovementbase.ui:17
@@ -4735,7 +4735,7 @@ msgstr "Geçerli oda denetimini etkinleştir"
 #: plugins/mapper/dialogs/dlgmapmovementbase.ui:30
 #, kde-format
 msgid "Invalid Move Strings"
-msgstr "Geçersiz Hareket Dizileri"
+msgstr "Geçersiz Hareket Dizgeleri"
 
 #. i18n: ectx: property (text), widget (QPushButton, m_cmdAdd)
 #: plugins/mapper/dialogs/dlgmapmovementbase.ui:61
