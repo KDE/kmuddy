@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: kmuddy\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 02:54+0000\n"
-"PO-Revision-Date: 2026-12-07 17:44+0300\n"
+"PO-Revision-Date: 2026-12-20 13:29+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -1379,7 +1379,7 @@ msgstr ""
 #: kmuddy/dialogs/dlgappsettings.cpp:241
 #, kde-format
 msgid "&History buffer size"
-msgstr "&Geçmiş arabellek boyutu"
+msgstr "&Geçmiş ara bellek boyutu"
 
 #: kmuddy/dialogs/dlgappsettings.cpp:241
 #, kde-format
@@ -1387,7 +1387,7 @@ msgid ""
 "Size of output scroll-back buffer. Please note that this setting will only "
 "affect new connections, existing ones will keep their history setting."
 msgstr ""
-"Çıktı geri sarma arabelleğinin boyutu. Bu bağlantının yalnızca yeni "
+"Çıktı geri sarma ara belleğinin boyutu. Bu bağlantının yalnızca yeni "
 "bağlantıları etkileyeceğini, var olanların kendi geçmiş ayarlarını "
 "koruyacağını not edin."
 
@@ -1948,7 +1948,7 @@ msgstr "Çoğaltılamıyor"
 #: kmuddy/dialogs/dlgdumpbuffer.cpp:38
 #, kde-format
 msgid "Dump output buffer"
-msgstr "Çıktı arabelleğini dök"
+msgstr "Çıktı ara belleğini dök"
 
 #: kmuddy/dialogs/dlgdumpbuffer.cpp:44
 #, kde-format
@@ -1962,9 +1962,9 @@ msgid ""
 "displayed part up to the end of buffer will be dumped. Otherwise entire "
 "buffer will be dumped (default)."
 msgstr ""
-"Bu etkinleştirildiğinde, yalnızca geçmiş arabelleğinin o anda görüntülenen "
-"kısmından arabelleğin sonuna kadar olan kısmı dökülecektir. Aksi takdirde "
-"arabelleğin tamamı boşaltılacaktır (varsayılan)."
+"Bu etkinleştirildiğinde, yalnızca geçmiş ara belleğinin o anda görüntülenen "
+"kısmından ara belleğin sonuna kadar olan kısmı dökülecektir. Aksi takdirde "
+"ara belleğin tamamı boşaltılacaktır (varsayılan)."
 
 #: kmuddy/dialogs/dlgdumpbuffer.cpp:52 kmuddy/dialogs/dlgtranscript.cpp:86
 #, kde-format
@@ -2755,7 +2755,7 @@ msgstr ""
 #: kmuddy/dialogs/dlgtranscript.cpp:79
 #, kde-format
 msgid "Include buffer &dump"
-msgstr "Arabellek &dökümünü içer"
+msgstr "Ara bellek &dökümünü içer"
 
 #: kmuddy/dialogs/dlgtranscript.cpp:80
 #, kde-format
@@ -2763,7 +2763,7 @@ msgid ""
 "This will cause KMuddy to add complete buffer dump to the beginning of the "
 "transcript file."
 msgstr ""
-"Bu, KMuddy’nin yazıdöküm dosyasının başına tam arabellek dökümü eklemesine "
+"Bu, KMuddy’nin yazıdöküm dosyasının başına tam ara bellek dökümü eklemesine "
 "neden olacaktır."
 
 #: kmuddy/dialogs/dlgtranscript.cpp:109
@@ -2953,7 +2953,7 @@ msgstr "&Oturum yazıdökümü"
 #: kmuddy/kmuddy.cpp:374
 #, kde-format
 msgid "Dump output &buffer..."
-msgstr "Çıktı arabelleğini dö&k…"
+msgstr "Çıktı ara belleğini dö&k…"
 
 #: kmuddy/kmuddy.cpp:378
 #, kde-format
