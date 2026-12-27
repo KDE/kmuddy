@@ -835,6 +835,11 @@ msgid ""
 "names from a list (using the condition to check if a match is in the list), "
 "or something like that."
 msgstr ""
+"<p>与全局匹配，如果一个触发器/触发器不止一次包含模式的话，它可以匹配多次。 例"
+"如，如果图案是反常的，它只能在 abcdabcd 的全球匹配上匹配一次，但如果开启，它"
+"只匹配两次。 对于每个比赛，请求的动作都会执行。所以命令可以多次发送，每次匹配"
+"一次。</p><p>注意，如果条件失败，将不会终止扫描， 这样您可以使用这个来突出显"
+"示列表中的名字(使用条件来检查是否在列表中匹配), 或类似的东西。"
 
 #: kmuddy/ctriggereditor.cpp:287 kmuddy/ctriggereditor.cpp:294
 #, kde-format
